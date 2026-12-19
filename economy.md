@@ -86,5 +86,5 @@ mass allele at 1, black and laced (both alleles). *Best golden* adds two golden 
 
 ## What the peas are for
 
-Spend them in the `/shop`: more room for ducks and items, a lab, gear and supplies. Prices are on the [Shop](shop.md)
+Spend them in the `/shop`: more room for ducks and items, a lab, gear and supplies. Prices are on the [Shop](shop)
 page. There is no way to sell items, and nothing costs peas except the shop.
