@@ -7,7 +7,7 @@
 | Cooldown between attempts | **10 minutes** | `Game.CatchCooldownMinutes`. Starts on every attempt, win or lose. Stored in the database, so a bot restart doesn't reset it. |
 | Chance to catch a duck | **65%** | `Game.CatchChance`. |
 
-Gear and consumables improve both numbers; see [Shop](shop.md#how-bonuses-add-up).
+Gear and consumables improve both numbers; see [Shop](shop#how-bonuses-add-up).
 
 A catch is only the start: the duck is *pending* until you take it home or let it go. If your duck pens are full,
 you can't take it home (you can still let it go).
@@ -37,7 +37,7 @@ Wild ducks are always **pure-bred**; hybrids only come from breeding.
 
 A duck's colour gene has two alleles, each drawn from its breed's pool. The colour you see is the **dominant**
 (highest-numbered) of the two: Black beats Brown beats Buff beats White. The same goes for pattern: Laced beats
-Spotted beats Solid. See [Genetics](genetics.md).
+Spotted beats Solid. See [Genetics](genetics).
 
 Chance of each visible colour, per breed (before the golden gene, see below):
 
@@ -81,11 +81,11 @@ Every wild duck gets two alleles of the golden gene, each one golden with a **6%
 | Carrier (one golden allele, looks normal) | 11.28% |
 | No golden allele | 88.36% |
 
-A visibly golden duck is worth three times as much (see [Economy](economy.md)). Carriers are the way to breed more
+A visibly golden duck is worth three times as much (see [Economy](economy)). Carriers are the way to breed more
 of them.
 
 ## Size and sex of a wild duck
 
 Size and body mass are polygenic: each is the sum of several 0/1 alleles with a coin flip each, so most ducks are
-average and extremes are rare. The exact distribution is on the [Genetics](genetics.md#size-classes) page.
+average and extremes are rare. The exact distribution is on the [Genetics](genetics#size-classes) page.
 Sex is 50/50.
