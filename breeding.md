@@ -25,7 +25,7 @@
 | Heat Lamp only | ×0.80 | 24.0 min |
 | Improved incubator + Heat Lamp | ×0.40 | 12.0 min |
 
-The factor is the lab factor times (1 − Heat Lamp's 20%), and never goes below ×0.25. See [Shop](shop.md).
+The factor is the lab factor times (1 − Heat Lamp's 20%), and never goes below ×0.25. See [Shop](shop).
 
 ## Inheritance
 
