@@ -9,10 +9,10 @@ Tries to catch a wild duck at the pond. Visible to the whole channel.
 
 - Each attempt starts a **cooldown** (10 minutes by default, shorter with gear and buffs), win or lose. If you try
   again too early you get a private reminder with a countdown.
-- The chance of catching a duck is **65%** by default (see [Catching](catching.md)).
+- The chance of catching a duck is **65%** by default (see [Catching](catching)).
 - A caught duck is stored as *pending*. The message has two buttons, only for you:
   - **Take it home** opens a pop-up to name the duck (leave it empty to name it after its breed). Needs a free
-    place in your duck pens (20 to start, see [Shop](shop.md)).
+    place in your duck pens (20 to start, see [Shop](shop)).
   - **Let it go** releases the duck. It hands you peas as it leaves.
 
 ### `/ducks [page]` *(private)*
@@ -41,7 +41,7 @@ Opens a pop-up where you choose a **drake**, a **hen** and, if you own any, a **
   the channel. Nesting ducks can't be released or bred again.
 - The hatched duckling is announced in the same channel, mentioning you, with **Keep it** (name it) and **Let it go**
   buttons, just like a catch.
-- If the two ducks are related, the announcement warns you. See [Breeding](breeding.md).
+- If the two ducks are related, the announcement warns you. See [Breeding](breeding).
 
 ## Shop
 
