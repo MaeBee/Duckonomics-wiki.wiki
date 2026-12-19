@@ -10,6 +10,8 @@ Tries to catch a wild duck at the pond. Visible to the whole channel.
 - Each attempt starts a **cooldown** (10 minutes by default, shorter with gear and buffs), win or lose. If you try
   again too early you get a private reminder with a countdown.
 - The chance of catching a duck is **65%** by default (see [Catching](catching)).
+- A successful catch earns **XP** (shown on the message). If it makes you level up, the message says so and lists what
+  unlocked.
 - A caught duck is stored as *pending*. The message has two buttons, only for you:
   - **Take it home** opens a pop-up to name the duck (leave it empty to name it after its breed). Needs a free
     place in your duck pens (20 to start, see [Shop](shop)).
@@ -40,7 +42,7 @@ Opens a pop-up where you choose a **drake**, a **hen** and, if you own any, a **
 - The pair nests until the egg hatches (30 minutes by default, faster with the incubator). The nest is announced in
   the channel. Nesting ducks can't be released or bred again.
 - The hatched duckling is announced in the same channel, mentioning you, with **Keep it** (name it) and **Let it go**
-  buttons, just like a catch.
+  buttons, just like a catch. Hatching earns **XP**, and a level-up is announced there too.
 - If the two ducks are related, the announcement warns you. See [Breeding](breeding).
 
 ## Shop
@@ -50,5 +52,5 @@ Three pages: **Buildings**, **Gear**, **Supplies** (consumables and, once you ha
 Pick something from the drop-down to buy or upgrade it.
 
 ### `/inventory` *(private)*
-What you're wearing, your total bonuses (catch chance, cooldown, mutation, peas, hatch time, luck), active buffs, and
+Your level and XP bar, what you're wearing, your total bonuses (catch chance, cooldown, mutation, peas, hatch time, luck, XP), active buffs, and
 what's in storage. Drop-downs let you **wear** gear, **use** a consumable, or **take off** a piece.

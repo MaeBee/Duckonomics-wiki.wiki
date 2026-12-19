@@ -84,6 +84,11 @@ mass allele at 1, black and laced (both alleles). *Best golden* adds two golden 
 | Call | 90 | 102 | 149 | 541 |
 | Muscovy | 140 | 158 | 232 | 842 |
 
+## Peas and XP are separate
+
+Peas come only from releasing; **XP comes from catching and hatching**, whether you keep the duck or let it go. A duck
+you keep for breeding still earned its XP, it just didn't pay peas. See [Progression](progression).
+
 ## What the peas are for
 
 Spend them in the `/shop`: more room for ducks and items, a lab, gear and supplies. Prices are on the [Shop](shop)
