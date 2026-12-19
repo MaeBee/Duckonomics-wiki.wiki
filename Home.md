@@ -12,6 +12,7 @@ so if a number in the code changes, regenerate (or fix) the page.
 | [Progression](progression) | XP, levels, and what unlocks when |
 | [Economy](economy) | What a duck is worth, releasing for peas, bonuses |
 | [Shop](shop) | Buildings, gear sets, consumables and breeding feeds, with prices |
+| [Sequencing](sequencing) | The genome sequencer: how to use it and who can see a sequenced genome |
 
 ## The game in one minute
 
@@ -22,7 +23,7 @@ so if a number in the code changes, regenerate (or fix) the page.
    Catching or hatching a duck also earns **XP** according to its worth; levels unlock shop items.
 4. `/breed` pairs a drake and a hen from your home. After a while their egg hatches and you can **keep** the
    duckling or let it go.
-5. Every duck carries hidden **genes** that decide how it looks, how big it is and what it is worth. Breeding mixes
+5. Every duck carries hidden **genes** (a lab **genome sequencer** can reveal them) that decide how it looks, how big it is and what it is worth. Breeding mixes
    its parents' genes, with a pinch of mutation. Breed unrelated ducks for healthy lines and good traits;
    inbreeding makes ducklings worse.
 6. `/shop` spends peas on **buildings** (more room, a lab), **gear** that improves catching, cooldowns, breeding and

@@ -1,7 +1,7 @@
 # Genetics
 
 Every duck has a hidden **genome**: a handful of genes, each stored as a pair of **alleles** (one inherited from each
-parent). Players only ever see the results (the phenotype). A future genome sequencer can show the genes themselves.
+parent). Players only ever see the results (the phenotype). The lab's [genome sequencer](sequencing) can show the genes themselves.
 
 ## The genes
 
@@ -105,7 +105,7 @@ that name alone if the share is **85% or more** (14 of 16 alleles); otherwise it
 *Mallard-Pekin hybrid*, using the two biggest shares. A hybrid's base weight, length, dimorphism and base value
 are the share-weighted averages of its breeds.
 
-Breed shares aren't shown to players yet; the genome sequencer will show them.
+Breed shares aren't shown to players, except in a duck's [sequenced genome](sequencing).
 
 ## Colour names
 

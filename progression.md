@@ -104,7 +104,7 @@ unlocks yet).
 
 Everything not listed is available from level 1. Gear sets unlock over three levels: head, then body, then feet.
 Building upgrades need a player level that rises with each upgrade: Duck Pen upgrade *n* (counting from 0) needs level
-`1 + 2n`, Storage Room upgrade *n* needs `2 + 3n`, and the three lab upgrades need levels 8, 12 and 20.
+`1 + 2n`, Storage Room upgrade *n* needs `2 + 3n`, and the four lab upgrades need levels 8, 12, 20 and 25.
 
 | Level | Becomes available |
 |:---:|---|
@@ -129,7 +129,7 @@ Building upgrades need a player level that rises with each upgrade: Duck Pen upg
 | 20 | 📦 Storage Room level 7, 🔬 Lab level 3 |
 | 21 | 🛖 Duck Pen level 11 |
 | 23 | 🛖 Duck Pen level 12, 📦 Storage Room level 8 |
-| 25 | 🌽 Golden Corn, 🛖 Duck Pen level 13 |
+| 25 | 🌽 Golden Corn, 🛖 Duck Pen level 13, 🔬 Lab level 4 |
 | 26 | 📦 Storage Room level 9 |
 | 27 | 🛖 Duck Pen level 14 |
 | 29 | 🛖 Duck Pen level 15 |

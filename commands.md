@@ -26,11 +26,27 @@ you have out of how many your pens hold, and your pea balance.
 - **Rename** opens a pop-up with a drop-down of the ducks on this page and a name field.
 - **Release** opens a pop-up with a drop-down of the ducks on this page (each shows the peas you'd get). Ducks that
   are nesting can't be released.
+- **🧬 Sequence a genome** (only once you own the Genome Sequencer) opens a pop-up with a drop-down of the ducks on this
+  page that haven't been sequenced. See [Sequencing](sequencing). Ducks also show whether they are sequenced or
+  being sequenced.
 
 ### `/inspect id` *(private)* and `/show id` *(visible to the channel)*
 A close look at any duck by ID, including ducks that have been released or belong to someone else: breed, sex,
 colour, pattern, size, weight, worth, parents (by name), provenance (*Bred* or *Caught in the wild*), inbreeding if
-any, and its status (at someone's home, released, nesting, undecided). The genome itself stays hidden.
+any, and its status (at someone's home, released, nesting, undecided).
+
+A duck's **genome** is only shown once it has been [sequenced](sequencing), and then only to its owner, or to
+everyone once the duck has been released. If the owner uses `/show` on a sequenced duck, they are choosing to share the
+genome with the channel.
+
+### `/profile [player]` *(visible to the channel)*
+A player's progress at a glance (yours, or the player you pick):
+
+- **Level**, XP and a progress bar to the next level.
+- **Ducks**: caught in the wild, bred, at home (out of what their pens hold) and released.
+- **Best duck**: the most valuable duck they ever caught or bred (released ones count), with its ID, so anyone can
+  look at it with `/show`.
+- **Coming up**: the next couple of levels that unlock something in the shop, and what they unlock.
 
 ## Breeding
 

@@ -61,6 +61,7 @@ nearest 5. Worn gear doesn't take up storage.
 | 1 | Incubator | Eggs hatch in **75%** of the normal time | 300 | 8 |
 | 2 | Feed Station | Unlocks breeding feeds | 600 | 12 |
 | 3 | Improved incubator | Eggs hatch in **50%** of the normal time | 1,200 | 20 |
+| 4 | Genome Sequencer | Lets you sequence your ducks' genomes (see [Sequencing](sequencing)) | 2,500 | 25 |
 
 ## Gear
 
