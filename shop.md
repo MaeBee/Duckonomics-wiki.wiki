@@ -86,7 +86,7 @@ Different consumables stack with each other and with gear.
 |---|---:|---|---:|
 | 🍞 Stale Bread | 40 | +10% catch chance | 30 min |
 | 📯 Lure Whistle | 60 | −35% catch cooldown | 30 min |
-| 🌱 Rare Seed Mix | 90 | Rare breeds more likely (luck 0.5, see [Catching](catching.md#which-breed-turns-up)) | 30 min |
+| 🌱 Rare Seed Mix | 90 | Rare breeds more likely (luck 0.5, see [Catching](catching#which-breed-turns-up)) | 30 min |
 | 🧲 Pea Magnet | 70 | +25% peas from releases | 30 min |
 | 💡 Heat Lamp | 80 | −20% egg hatch time, **for nests started while it's on** | 60 min |
 | ☢️ Glowing Pond Water | 120 | +100% mutation chance, **for nests started while it's active** | 60 min |
@@ -96,7 +96,7 @@ Hatch and mutation bonuses are locked in when the nest starts, so the buff can r
 ## Breeding feeds
 
 Need the **Feed Station** (lab level 2) to buy. Chosen in `/breed`, one per nest, used up when the nest starts.
-They nudge one gene (see [Breeding](breeding.md#breeding-feeds)); they never guarantee anything.
+They nudge one gene (see [Breeding](breeding#breeding-feeds)); they never guarantee anything.
 
 | Feed | Price | Nudges |
 |---|---:|---|
