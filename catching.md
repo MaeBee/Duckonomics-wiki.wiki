@@ -14,22 +14,28 @@ you can't take it home (you can still let it go).
 
 ## Which breed turns up?
 
-Each breed has a **spawn weight** (out of 100). The breed of a wild duck is picked with those odds.
+Each breed has a **spawn weight** (out of 120). The breed of a wild duck is picked with those odds.
 
-**Rare Seed Mix** (a consumable) flattens the odds: every weight is raised to the power `1 - luck`, then the odds are
-recomputed. Luck 0.5 is the Rare Seed Mix on its own, 0.8 is the most luck you can have.
+**Luck** (the Lucky Charm Set and the Rare Seed Mix) flattens the odds: every weight is raised to the power `1 - luck`, then the odds are
+recomputed. Luck 0.4 is a full Lucky Charm Set, 0.5 is the Rare Seed Mix on its own, 0.8 is the most luck you can have.
 
-| Breed | Weight | Normal | Luck 0.5 | Luck 0.8 |
-|---|---:|---:|---:|---:|
-| Mallard | 40 | 40.0% | 23.2% | 15.2% |
-| Pekin | 15 | 15.0% | 14.2% | 12.5% |
-| Khaki Campbell | 12 | 12.0% | 12.7% | 12.0% |
-| Indian Runner | 10 | 10.0% | 11.6% | 11.6% |
-| Swedish | 7 | 7.0% | 9.7% | 10.8% |
-| Cayuga | 6 | 6.0% | 9.0% | 10.4% |
-| Rouen | 5 | 5.0% | 8.2% | 10.1% |
-| Call | 3 | 3.0% | 6.3% | 9.1% |
-| Muscovy | 2 | 2.0% | 5.2% | 8.4% |
+| Breed | Weight | Normal | Luck 0.4 | Luck 0.5 | Luck 0.8 |
+|---|---:|---:|---:|---:|---:|
+| Mallard | 40 | 33.3% | 19.5% | 16.7% | 9.9% |
+| Pekin | 15 | 12.5% | 10.8% | 10.2% | 8.1% |
+| Khaki Campbell | 12 | 10.0% | 9.5% | 9.1% | 7.8% |
+| Indian Runner | 10 | 8.3% | 8.5% | 8.4% | 7.5% |
+| Swedish | 7 | 5.8% | 6.9% | 7.0% | 7.0% |
+| Cayuga | 6 | 5.0% | 6.3% | 6.5% | 6.8% |
+| Rouen | 5 | 4.2% | 5.6% | 5.9% | 6.5% |
+| Call | 3 | 2.5% | 4.1% | 4.6% | 5.9% |
+| Muscovy | 2 | 1.7% | 3.2% | 3.7% | 5.4% |
+| Teal | 6 | 5.0% | 6.3% | 6.5% | 6.8% |
+| Pintail | 5 | 4.2% | 5.6% | 5.9% | 6.5% |
+| Crested | 3 | 2.5% | 4.1% | 4.6% | 5.9% |
+| Wood Duck | 3 | 2.5% | 4.1% | 4.6% | 5.9% |
+| Mandarin | 2 | 1.7% | 3.2% | 3.7% | 5.4% |
+| Eider | 1 | 0.8% | 2.1% | 2.6% | 4.7% |
 
 Wild ducks are always **pure-bred**; hybrids only come from breeding.
 
@@ -52,6 +58,12 @@ Chance of each visible colour, per breed (before the golden gene, see below):
 | Rouen | 0.0% | 0.0% | 56.2% | 43.8% |
 | Call | 6.2% | 18.8% | 31.2% | 43.8% |
 | Muscovy | 25.0% | 0.0% | 31.2% | 43.8% |
+| Teal | 0.0% | 0.0% | 56.2% | 43.8% |
+| Pintail | 0.0% | 16.0% | 48.0% | 36.0% |
+| Crested | 16.0% | 20.0% | 28.0% | 36.0% |
+| Wood Duck | 0.0% | 0.0% | 25.0% | 75.0% |
+| Mandarin | 0.0% | 4.0% | 32.0% | 64.0% |
+| Eider | 6.2% | 18.8% | 0.0% | 75.0% |
 
 Chance of each visible pattern, per breed:
 
@@ -66,9 +78,15 @@ Chance of each visible pattern, per breed:
 | Rouen | 0.0% | 11.1% | 88.9% |
 | Call | 11.1% | 33.3% | 55.6% |
 | Muscovy | 25.0% | 75.0% | 0.0% |
+| Teal | 0.0% | 44.4% | 55.6% |
+| Pintail | 11.1% | 33.3% | 55.6% |
+| Crested | 44.4% | 55.6% | 0.0% |
+| Wood Duck | 0.0% | 11.1% | 88.9% |
+| Mandarin | 0.0% | 6.2% | 93.8% |
+| Eider | 25.0% | 75.0% | 0.0% |
 
 Across all wild ducks at normal luck, the visible colours come out as
-White 12.5%, Buff 15.4%, Brown 36.9%, Black 35.2%.
+White 10.9%, Buff 14.2%, Brown 37.4%, Black 37.5%.
 
 ## Golden ducks
 

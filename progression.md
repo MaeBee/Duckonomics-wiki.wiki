@@ -29,8 +29,8 @@ All XP bonuses are **added**, then multiply the server rate:
 |---|---|
 | 🔭 Binoculars / 🦺 Field Vest / 👟 Hiking Boots (Naturalist's Kit) | +5% / +8% / +5% |
 | Complete Naturalist's Kit | +7% more (**+25%** in total) |
-| 📓 Birdwatcher's Notebook (30 min) | +50% |
-| 🍵 Thermos of Pond Tea (60 min) | +25% |
+| 📓 Birdwatcher's Notebook (60 min) | +50% |
+| 🍵 Thermos of Pond Tea (120 min) | +25% |
 
 Everything together is +100%, so ×2.0.
 
@@ -50,6 +50,12 @@ laced, without golden (see [Economy](economy#worth-per-breed)). Multiplier ×1.
 | Rouen | 73 | 73 | 110 | 108 | 108 | 162 |
 | Call | 102 | 102 | 153 | 149 | 149 | 224 |
 | Muscovy | 158 | 158 | 237 | 232 | 232 | 348 |
+| Teal | 40 | 40 | 60 | 58 | 58 | 87 |
+| Pintail | 62 | 62 | 93 | 91 | 91 | 136 |
+| Crested | 85 | 85 | 128 | 124 | 124 | 186 |
+| Wood Duck | 124 | 124 | 186 | 182 | 182 | 273 |
+| Mandarin | 181 | 181 | 272 | 265 | 265 | 398 |
+| Eider | 226 | 226 | 339 | 331 | 331 | 496 |
 
 ## Levels
 
@@ -121,9 +127,9 @@ Building upgrades need a player level that rises with each upgrade: Duck Pen upg
 | 12 | Safety Goggles, 🥣 Growth Mash, 🌾 Lean Pellets, 🍲 Hearty Stew, 🥗 Light Salad, 🔬 Lab level 2 |
 | 13 | Lab Coat, 🛖 Duck Pen level 7 |
 | 14 | Rubber Boots, 🌙 Moonlit Oats, 🌻 Sunflower Seeds, 🌰 Chestnut Crumble, 🫐 Midnight Berries, 📦 Storage Room level 5 |
-| 15 | ☢️ Glowing Pond Water, 🛖 Duck Pen level 8 |
-| 16 | 🫘 Speckled Grain, 🐛 Lacewing Larvae |
-| 17 | 🛖 Duck Pen level 9, 📦 Storage Room level 6 |
+| 15 | Lucky Top Hat, ☢️ Glowing Pond Water, 🛖 Duck Pen level 8 |
+| 16 | Clover Waistcoat, 🫘 Speckled Grain, 🐛 Lacewing Larvae |
+| 17 | Horseshoe Boots, 🛖 Duck Pen level 9, 📦 Storage Room level 6 |
 | 18 | 🥩 Drake Diet, 🥬 Hen Diet |
 | 19 | 🛖 Duck Pen level 10 |
 | 20 | 📦 Storage Room level 7, 🔬 Lab level 3 |

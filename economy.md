@@ -42,6 +42,12 @@ base values weighted by share.
 | Rouen | 65 | 5 |
 | Call | 90 | 3 |
 | Muscovy | 140 | 2 |
+| Teal | 35 | 6 |
+| Pintail | 55 | 5 |
+| Crested | 75 | 3 |
+| Wood Duck | 110 | 3 |
+| Mandarin | 160 | 2 |
+| Eider | 200 | 1 |
 
 Rarer breeds are worth more.
 
@@ -83,6 +89,68 @@ mass allele at 1, black and laced (both alleles). *Best golden* adds two golden 
 | Rouen | 65 | 73 | 108 | 391 |
 | Call | 90 | 102 | 149 | 541 |
 | Muscovy | 140 | 158 | 232 | 842 |
+| Teal | 35 | 40 | 58 | 211 |
+| Pintail | 55 | 62 | 91 | 331 |
+| Crested | 75 | 85 | 124 | 451 |
+| Wood Duck | 110 | 124 | 182 | 662 |
+| Mandarin | 160 | 181 | 265 | 962 |
+| Eider | 200 | 226 | 331 | 1203 |
+
+
+## Balance: what things are worth
+
+How the prices were set. Assumptions for an **active** player: they try as soon as the cooldown ends (**6 attempts an
+hour** at the default 10-minute cooldown, so 3 in half an hour), catch with the base **65%** chance, and release every
+duck. Over all breeds, a wild duck is worth **46 peas on average** (most are worth far less; the rare breeds pull
+the average up), so:
+
+- one attempt is worth about **30 peas**, and
+- an active hour is worth about **181 peas** (and about as much XP).
+
+Breeding for better ducks raises that a lot: a good hybrid is worth several times the average wild duck, and a golden
+one more again.
+
+### Consumables
+
+A consumable should pay for itself within its duration. *Extra* is what the buff adds for an active player over its
+whole duration, *Return* is extra ÷ price.
+
+| Item | Price | Lasts | Extra peas | Return | Why |
+|---|---:|---:|---:|---:|---|
+| 🍞 Stale Bread | 10 | 60 min | +28 | ×2.8 | +10% catch chance |
+| 📯 Lure Whistle | 35 | 60 min | +97 | ×2.8 | −35% cooldown: about 3 more attempts an hour |
+| 🌱 Rare Seed Mix | 30 | 60 min | +89 | ×3.0 | rarer breeds are worth far more |
+| 🧲 Pea Magnet | 15 | 60 min | +45 | ×3.0 | +25% peas |
+
+The XP buffs, over their whole duration:
+
+| Item | Price | Lasts | Extra XP | Why |
+|---|---:|---:|---:|---|
+| 📓 Birdwatcher's Notebook | 30 | 60 min | +90 XP | +50% XP |
+| 🍵 Thermos of Pond Tea | 25 | 120 min | +90 XP | +25% XP for twice as long |
+
+The Heat Lamp (15) and Glowing Pond Water (40) help breeding rather than income: a faster egg, and double the mutation
+chance for the egg. Breeding feeds cost 25 to 30 peas (Golden Corn 100): a fraction of one egg's worth.
+
+### Gear
+
+Permanent, so it is judged by payback time at the same pace. *Extra* is peas per active hour.
+
+| Set | Price | Extra / hour | Payback | Bonus |
+|---|---:|---:|---:|---|
+| 🌲 Hunter's Camo | 400 | +42 | 10 h | +15 points of catch chance |
+| 🎭 Duck Costume | 440 | +60 | 7 h | −25% cooldown |
+| 🌱 Pea Picker's Outfit | 500 | +45 | 11 h | +25% peas |
+| 🍀 Lucky Charm Set | 740 | +69 | 11 h | luck 0.4 |
+
+The Naturalist's Kit (470) and Lab Outfit (660) pay in XP and mutations rather than peas.
+
+### Reading these numbers
+
+They describe someone who plays every cooldown. Someone who plays half of them earns half as much from everything, and
+the buffs and gear pay back proportionally more slowly, but the prices stay proportionate. Buffs only pay while
+you're around to use them, which is why they are cheap.
+
 
 ## Peas and XP are separate
 

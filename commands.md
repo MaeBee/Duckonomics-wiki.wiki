@@ -22,6 +22,11 @@ Your ducks at home, newest first, with their ID, size, weight and worth. The foo
 you have out of how many your pens hold, and your pea balance.
 
 - **◀ / ▶** turn the page.
+- **🔎 Sort & filter** opens a pop-up with four drop-downs (your current choices are pre-selected):
+  **breed** (any, hybrids of any mix, or one breed; a breed means ducks that are at least 85% that breed),
+  **sex**, **genome** (sequenced or not) and **sort order** (newest, oldest, worth high to low, worth low to high, or
+  name). The button turns green while a filter is on, and the list says what it's showing. Paging, renaming,
+  releasing and inspecting all respect the filter. To reset, choose "Any" everywhere and the newest-first order.
 - The **drop-down** inspects a duck on this page.
 - **Rename** opens a pop-up with a drop-down of the ducks on this page and a name field.
 - **Release** opens a pop-up with a drop-down of the ducks on this page (each shows the peas you'd get). Ducks that
@@ -50,8 +55,15 @@ A player's progress at a glance (yours, or the player you pick):
 
 ## Breeding
 
-### `/breed`
-Opens a pop-up where you choose a **drake**, a **hen** and, if you own any, a **breeding feed** (optional).
+### `/breed [father] [mother]`
+Pairs a drake and a hen. The two parameters are optional duck IDs (the IDs are shown in `/ducks`):
+
+- **Both given:** the nest starts right away, no pop-up (so no feed can be added this way).
+- **One given:** the pop-up opens with that parent **fixed** (shown as text) and a drop-down only for the other one,
+  plus the feed choice.
+- **Neither:** the pop-up has a drop-down for each parent, plus the feed choice.
+
+The pop-up lets you choose a **drake**, a **hen** and, if you own any, a **breeding feed** (optional).
 
 - Both ducks must be at home and not already nesting. You can only have **one pair nesting at a time**, and there
   must be room at home for the duckling.

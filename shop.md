@@ -75,28 +75,36 @@ set** adds a **set bonus**. Mix and match across sets if you like, but you only 
 | 🌱 **Pea Picker's Outfit**: peas | 👒 Straw Hat +5% (🫛150, lvl 7) | 👖 Overalls +8% (🫛200, lvl 8) | 👞 Garden Clogs +5% (🫛150, lvl 9) | +7% | **+25%** peas from releases (500 peas) |
 | 🎭 **Duck Costume**: cooldown | 🎭 Duck Beak Mask −5% (🫛130, lvl 9) | 🪶 Feather Suit −7% (🫛180, lvl 10) | 🩴 Flipper Boots −5% (🫛130, lvl 11) | −8% | **−25%** catch cooldown (440 peas) |
 | 🧪 **Lab Outfit**: mutation | 🥽 Safety Goggles +15% (🫛200, lvl 12) | 🥼 Lab Coat +20% (🫛260, lvl 13) | 👢 Rubber Boots +15% (🫛200, lvl 14) | +25% | **+75%** mutation chance (660 peas) |
+| 🍀 **Lucky Charm Set**: luck | 🎩 Lucky Top Hat +8% (🫛220, lvl 15) | 🍀 Clover Waistcoat +12% (🫛300, lvl 16) | 🥿 Horseshoe Boots +8% (🫛220, lvl 17) | +12% | **+40%** rare-breed luck (740 peas) |
 
 A complete set takes three levels to unlock: head first, then body, then feet.
 
 Camo adds *percentage points* to your catch chance (65% → 80%). The other bonuses are percentages: the Duck Costume
 takes 25% off the cooldown (10 min → 7 min 30 s), the Lab Outfit multiplies the mutation chance by 1.75, the Pea
-Picker's Outfit pays 25% more peas, the Naturalist's Kit gives 25% more XP.
+Picker's Outfit pays 25% more peas, the Naturalist's Kit gives 25% more XP. The Lucky Charm Set adds luck 0.4: rare
+breeds turn up more often at the pond (see [Catching](catching#which-breed-turns-up)).
 
 ## Consumables
 
 A short buff, started from `/inventory`. Using the same consumable again **restarts** its timer (it doesn't add up).
 Different consumables stack with each other and with gear.
 
+Normal buffs last **60 minutes**; the three long ones last **twice as long** (120 minutes). The base length is
+`Game.ConsumableBuffMinutes` in the config, and the long ones scale with it.
+
 | Item | Price | Needs level | Effect | Lasts |
 |---|---:|---:|---|---:|
-| 🍞 Stale Bread | 40 | 1 | +10% catch chance | 30 min |
-| 📯 Lure Whistle | 60 | 3 | −35% catch cooldown | 30 min |
-| 📓 Birdwatcher's Notebook | 80 | 4 | +50% XP from ducks | 30 min |
-| 🧲 Pea Magnet | 70 | 6 | +25% peas from releases | 30 min |
-| 🍵 Thermos of Pond Tea | 70 | 6 | +25% XP from ducks | 60 min |
-| 🌱 Rare Seed Mix | 90 | 8 | Rare breeds more likely (luck 0.5, see [Catching](catching#which-breed-turns-up)) | 30 min |
-| 💡 Heat Lamp | 80 | 10 | −20% egg hatch time, **for nests started while it's on** | 60 min |
-| ☢️ Glowing Pond Water | 120 | 15 | +100% mutation chance, **for nests started while it's active** | 60 min |
+| 🍞 Stale Bread | 10 | 1 | +10% catch chance | 60 min |
+| 📯 Lure Whistle | 35 | 3 | −35% catch cooldown | 60 min |
+| 📓 Birdwatcher's Notebook | 30 | 4 | +50% XP from ducks | 60 min |
+| 🧲 Pea Magnet | 15 | 6 | +25% peas from releases | 60 min |
+| 🍵 Thermos of Pond Tea | 25 | 6 | +25% XP from ducks | **120 min** |
+| 🌱 Rare Seed Mix | 30 | 8 | Rare breeds more likely (luck 0.5, see [Catching](catching#which-breed-turns-up)) | 60 min |
+| 💡 Heat Lamp | 15 | 10 | −20% egg hatch time, **for nests started while it's on** | **120 min** |
+| ☢️ Glowing Pond Water | 40 | 15 | +100% mutation chance, **for nests started while it's active** | **120 min** |
+
+Prices are set so that an active player gets their money back several times over; see
+[Economy](economy#balance-what-things-are-worth).
 
 Hatch and mutation bonuses are locked in when the nest starts, so the buff can run out before the egg hatches.
 
@@ -107,19 +115,19 @@ They nudge one gene (see [Breeding](breeding#breeding-feeds)); they never guaran
 
 | Feed | Price | Needs level | Nudges |
 |---|---:|---:|---|
-| 🥣 Growth Mash | 60 | 12 | Size towards big |
-| 🌾 Lean Pellets | 60 | 12 | Size towards small |
-| 🍲 Hearty Stew | 60 | 12 | Body mass towards stocky |
-| 🥗 Light Salad | 60 | 12 | Body mass towards lean |
-| 🌙 Moonlit Oats | 70 | 14 | Colour towards white |
-| 🌻 Sunflower Seeds | 70 | 14 | Colour towards buff |
-| 🌰 Chestnut Crumble | 70 | 14 | Colour towards brown |
-| 🫐 Midnight Berries | 70 | 14 | Colour towards black |
-| 🫘 Speckled Grain | 70 | 16 | Pattern towards spotted |
-| 🐛 Lacewing Larvae | 70 | 16 | Pattern towards laced |
-| 🥩 Drake Diet | 60 | 18 | Sex towards drake (65%) |
-| 🥬 Hen Diet | 60 | 18 | Sex towards hen (65%) |
-| 🌽 Golden Corn | 200 | 25 | A long shot at the golden gene |
+| 🥣 Growth Mash | 25 | 12 | Size towards big |
+| 🌾 Lean Pellets | 25 | 12 | Size towards small |
+| 🍲 Hearty Stew | 25 | 12 | Body mass towards stocky |
+| 🥗 Light Salad | 25 | 12 | Body mass towards lean |
+| 🌙 Moonlit Oats | 30 | 14 | Colour towards white |
+| 🌻 Sunflower Seeds | 30 | 14 | Colour towards buff |
+| 🌰 Chestnut Crumble | 30 | 14 | Colour towards brown |
+| 🫐 Midnight Berries | 30 | 14 | Colour towards black |
+| 🫘 Speckled Grain | 30 | 16 | Pattern towards spotted |
+| 🐛 Lacewing Larvae | 30 | 16 | Pattern towards laced |
+| 🥩 Drake Diet | 25 | 18 | Sex towards drake (65%) |
+| 🥬 Hen Diet | 25 | 18 | Sex towards hen (65%) |
+| 🌽 Golden Corn | 100 | 25 | A long shot at the golden gene |
 
 ## How bonuses add up
 
@@ -132,7 +140,7 @@ All bonuses of the same kind are **added**, then capped:
 | Mutation chance | ×1 | + fractions (Lab Outfit, Glowing Water) | none |
 | Peas from releases | ×1 | + fractions (Pea Picker's, Pea Magnet) | none |
 | Egg hatch time | lab factor | the lab factor × (1 − Heat Lamp) | never below ×0.25 |
-| Rare-breed luck | 0 | Rare Seed Mix | 0.8 |
+| Rare-breed luck | 0 | Rare Seed Mix, Lucky Charm Set | 0.8 |
 | XP from ducks | ×1 (× `Game.XpMultiplier`) | + fractions (Naturalist's Kit, Notebook, Pond Tea) | none |
 
 Example: a full Camo set plus Stale Bread: 65% + 15% + 10% = **90%** catch chance. A full Duck Costume plus a Lure
