@@ -1,8 +1,5 @@
 # Duckonomics wiki
 
-How the game works, with the actual numbers. Everything here is generated from the same constants the bot uses,
-so if a number in the code changes, regenerate (or fix) the page.
-
 | Page | What's in it |
 |---|---|
 | [Commands](commands) | Every slash command and what the buttons and pop-ups do |
@@ -13,6 +10,7 @@ so if a number in the code changes, regenerate (or fix) the page.
 | [Economy](economy) | What a duck is worth, releasing for peas, bonuses |
 | [Shop](shop) | Buildings, gear sets, consumables and breeding feeds, with prices |
 | [Sequencing](sequencing) | The genome sequencer: how to use it and who can see a sequenced genome |
+| [Changelog](changelog) | All the recent changes to the bot |
 
 ## The game in one minute
 

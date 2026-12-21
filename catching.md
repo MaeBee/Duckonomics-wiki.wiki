@@ -5,9 +5,17 @@
 | | Default | Notes |
 |---|---:|---|
 | Cooldown between attempts | **10 minutes** | `Game.CatchCooldownMinutes`. Starts on every attempt, win or lose. Stored in the database, so a bot restart doesn't reset it. |
-| Chance to catch a duck | **65%** | `Game.CatchChance`. |
+| Chance to catch a duck | **65%** | `Game.CatchChance`. Your first few attempts are guaranteed, see below. |
 
 Gear and consumables improve both numbers; see [Shop](shop#how-bonuses-add-up).
+
+## Beginner's luck
+
+Your **first 3 catches are guaranteed** (`Game.GuaranteedCatches`). It counts ducks you have caught in the wild, so
+every attempt before your third catch succeeds. The catch message says how far along you are ("2/3"). After that, the
+normal chance applies. Set it to 0 to turn it off.
+
+## After a catch
 
 A catch is only the start: the duck is *pending* until you take it home or let it go. If your duck pens are full,
 you can't take it home (you can still let it go).

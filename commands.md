@@ -10,6 +10,7 @@ Tries to catch a wild duck at the pond. Visible to the whole channel.
 - Each attempt starts a **cooldown** (10 minutes by default, shorter with gear and buffs), win or lose. If you try
   again too early you get a private reminder with a countdown.
 - The chance of catching a duck is **65%** by default (see [Catching](catching)).
+- A new player's first 3 catches are guaranteed (see [Catching](catching#beginners-luck)).
 - A successful catch earns **XP** (shown on the message). If it makes you level up, the message says so and lists what
   unlocked.
 - A caught duck is stored as *pending*. The message has two buttons, only for you:
@@ -35,8 +36,9 @@ you have out of how many your pens hold, and your pea balance.
   page that haven't been sequenced. See [Sequencing](sequencing). Ducks also show whether they are sequenced or
   being sequenced.
 
-### `/inspect id` *(private)* and `/show id` *(visible to the channel)*
-A close look at any duck by ID, including ducks that have been released or belong to someone else: breed, sex,
+### `/inspect [id]` *(private)* and `/show [id]` *(visible to the channel)*
+A close look at any duck by ID. **The ID is optional:** leave it out and a pop-up lets you choose from your 25 newest
+ducks at home (for older ones, use `/ducks` or type the ID). With an ID you can look at any duck, including ducks that have been released or belong to someone else: breed, sex,
 colour, pattern, size, weight, worth, parents (by name), provenance (*Bred* or *Caught in the wild*), inbreeding if
 any, and its status (at someone's home, released, nesting, undecided).
 
